@@ -1,0 +1,20 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+
+# Java / Maven
+target/
+*.log
+
+# Spring Boot config
+application.properties
+application.yml
+application-*.yml
+
+# Secrets
+.env
+*.pem
+*.key
